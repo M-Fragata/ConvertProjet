@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,6 +13,7 @@
     />
 
     <link rel="stylesheet" href="styles.css" />
+    <script src="javascript.js" defer></script>
 
     <title>Convert</title>
   </head>
@@ -32,12 +33,12 @@
           <option value="GBP">Libra Esterlina</option>
         </select>
 
-        <button type="submit">Converter em reais</button>
+        <button type="button" id="botao">Converter em reais</button>
       </form>
 
-      <footer>
+      <footer id="resultado">
         <span id="description">US$ 1 = R$ 4,86</span>
-        <h1 id="result">486,00 Reais</h1>
+        <h1 id="convert">486,00 Reais</h1>
       </footer>
     </main>
   </body>
